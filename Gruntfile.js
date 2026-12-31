@@ -158,10 +158,6 @@ module.exports = function(grunt) {
 
         sass: {
             'dev': {
-                options: {
-                    sourcemap: 'inline',
-
-                },
                 files: [{
                     cwd: dir.src.sass,
                     dest: dir.dev.css,
@@ -173,7 +169,7 @@ module.exports = function(grunt) {
             },
             'build': {
                 options: {
-                    sourcemap: 'none'
+                    'no-source-map': true
                 },
                 files: [{
                     cwd: dir.src.sass,
